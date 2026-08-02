@@ -18,10 +18,15 @@ Verified no duplicate customer IDs, standardized yes/no churn flags, confirmed c
 <img width="1564" height="672" alt="IMG_20260415_145953" src="https://github.com/user-attachments/assets/1a819a57-739b-4af8-8e5b-e72e3e592e0c" />
 
 ## Recommendation
+
 •	Early tenure intervention for customers in months 1-10
+
 •	Month-to-month conversion strategy
+
 •	Fiber optic quality or pricing review
+
 •	Payment method intervention for electronic check users
+
 •	Family or Couple plans as Secondary offers
 
 ## Business Impact
