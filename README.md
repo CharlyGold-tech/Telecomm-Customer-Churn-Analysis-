@@ -14,3 +14,6 @@ Verified no duplicate customer IDs, standardized yes/no churn flags, confirmed c
 
 •	Tenure analysis showed customers within 1-10 months had the highest churn at 968 customers. Month-to-month contract holders had the highest churn at 1655 customers while Electronic check payment recorded the highest churn at 1071 customers. Fiber Optics service recorded the highest churn at 1,297 customers.
 
+## Dashboard Image
+
+
