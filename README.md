@@ -5,3 +5,12 @@ Using a public telecom customer churn dataset, this project investigates the fac
 
 ## Dataset
 7,043 customer records include; contract type, tenure, payment method, service subscriptions (fiber optic, DSL), gender, dependent and partner status and churn outcome. Public telecom dataset with no critical missing fields.
+
+## Data Cleaning
+Verified no duplicate customer IDs, standardized yes/no churn flags, confirmed correct data types for numeric tenure and revenue fields, and validated category labels across contract and payment columns.
+
+## Analysis
+•	1,869 customers churned out of 7,043 (a 26.55% churn rate). Gender showed no significant difference; male and female churn was approximately equal at 50% each. Customers with dependents; 161 male & 165 female churned while customers with partners; 350 male & 319 female churned. 
+
+•	Tenure analysis showed customers within 1-10 months had the highest churn at 968 customers. Month-to-month contract holders had the highest churn at 1655 customers while Electronic check payment recorded the highest churn at 1071 customers. Fiber Optics service recorded the highest churn at 1,297 customers.
+
